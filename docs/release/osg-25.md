@@ -65,6 +65,39 @@ Updates to critical packages are also announced by email and are sent to the fol
 Latest News
 -----------
 
+**December 10, 2026:** IGTF 1.149, HTCondor-CE 25.0.15, XRootD Monitoring Shoveler 2.4.0, xrootd-s3-http 0.6.10, htgettoken 2.7, XRootD 5.9.9; Upcoming: CVMFS 2.14.2, GlideinWMS 3.11.5, XRootD 6.2.2-1.1
+----------------------------------------------------------------------------------------------------------------------
+-   CA certificates based on [IGTF 1.149](http://dist.eugridpma.info/distribution/igtf/current/CHANGES)
+    -   Added RPDNC namespaces aligned with GEANT TCS and TENET CPS v2.3 (EU,ZA)
+-   [HTCondor-CE 25.0.15](https://htcondor.com/htcondor-ce/v25/releases/#december-10-2026-25015)
+    -   Update to support Slurm 26
+-   [XRootD Monitoring Shoveler 2.4.0](https://github.com/opensciencegrid/xrootd-monitoring-shoveler/releases/tag/v2.4.0)
+    -   Updated from 1.4.0 to 2.4.0
+    -   Adds the xrootd-monitoring-collector
+    -   Adds optional OAuth2 self-registration with the OSG shoveler registry
+    -   Add AMQP reliability and throughput improvements
+    -   See upstream release notes for details
+-   [xrootd-s3-http 0.6.10](https://github.com/PelicanPlatform/xrootd-s3-http/releases/tag/v0.6.10)
+    -   Fixes security issue relating to pointer and buffer handling
+-   [htgettoken 2.7](https://github.com/fermitools/htgettoken/releases/tag/v2.7)
+    -   Improves retry handling when a server in a high-availability configuration is down
+-   [XRootD 5.9.9](https://github.com/xrootd/xrootd/releases/tag/v5.9.9)
+    -   Fixes security issue relating to pointer and buffer handling
+-   Upcoming
+    -   [CVMFS 2.14.2](https://cvmfs.readthedocs.io/en/stable/cpt-releasenotes/#release-notes-for-cernvm-fs-2142)
+        -   Fixes important bugs
+        -   Everyone running 2.14.1 is strongly encouraged to upgrade
+    -   [GlideinWMS 3.11.5](https://glideinwms.fnal.gov/doc.v3_11_5/history.html#development)
+        -   All features and fixes from the [3.10.19](https://glideinwms.fnal.gov/doc.v3_10_19/history.html#stable) production release
+        -   Timeout no longer defaults to ten minutes
+        -   Full cvmfsexec support, via a feature flag
+        -   Fixes and improvements mostly to credential configuration and handling
+        -   See the section in the [CHANGELOG](https://github.com/glideinWMS/glideinwms/blob/branch_v3_11/CHANGELOG.md#v3115-2026-11-21) for important default changes
+    -   [XRootD 6.2.2-1.1](https://github.com/xrootd/xrootd/releases/tag/v6.2.2)
+        -   Multiple security and bug fixes; see release notes for details
+    -   [HTCondor-CE 25.15.15](https://htcondor.com/htcondor-ce/v25/releases/#december-10-2026-251515)
+        -   Update to support Slurm 26
+
 **November 24, 2026:** xrdcl-pelican 1.8.4; Upcoming: XRootD 6.2.0, xrdcl-pelican 1.8.4, xrdhttp-pelican 0.0.14, xrootd-lotman 0.1.0
 ----------------------------------------------------------------------------------------------------------------------
 -   [xrdcl-pelican 1.8.4](https://github.com/PelicanPlatform/xrdcl-pelican/releases#release-v1.8.3)
