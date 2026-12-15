@@ -65,6 +65,11 @@ Updates to critical packages are also announced by email and are sent to the fol
 Latest News
 -----------
 
+**December 15, 2026:** gfal2 2.35.1-1.1
+----------------------------------------------------------------------------------------------------------------------
+-   gfal2 2.35.1-1.1
+    -   Built to work with the XRootD 5 present in OSG 25
+
 **December 10, 2026:** IGTF 1.149, HTCondor-CE 25.0.15, XRootD Monitoring Shoveler 2.4.0, xrootd-s3-http 0.6.10, htgettoken 2.7, XRootD 5.9.9; Upcoming: CVMFS 2.14.2, GlideinWMS 3.11.5, XRootD 6.2.2-1.1
 ----------------------------------------------------------------------------------------------------------------------
 -   CA certificates based on [IGTF 1.149](http://dist.eugridpma.info/distribution/igtf/current/CHANGES)
