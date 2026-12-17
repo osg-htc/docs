@@ -65,6 +65,38 @@ Updates to critical packages are also announced by email and are sent to the fol
 Latest News
 -----------
 
+**December 17, 2026:** HTCondor 25.0.17; Upcoming: 25.15.17
+----------------------------------------------------------------------------------------------------------------------
+-   [HTCondor 25.0.17](https://htcondor.readthedocs.io/en/25.0/version-history/lts-versions-25-0.html#version-25-0-17)
+    -   [Security Fixes](https://htcondor.org/security/vulnerabilities/):
+        -   [HTCONDOR-2026-0003](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0003)
+        -   [HTCONDOR-2026-0004](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0004)
+        -   [HTCONDOR-2026-0005](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0005)
+        -   [HTCONDOR-2026-0006](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0006)
+        -   [HTCONDOR-2026-0007](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0007)
+    -   Fix `condor_watch_q` bug to show the correct job state after a checkpoint
+    -   Fix `condor_shadow` job history rotation to not lose epoch records
+    -   Fix `condor_userprio` bug to not show bogus resource usage when none exists
+    -   Fix a bug that could cause the schedd to exit when `$$()` expansion fails
+    -   HTCondor now closes files as the job owner to work better with Lustre
+
+-   Upcoming
+    -   [HTCondor 25.15.17](https://htcondor.readthedocs.io/en/25.x/version-history/feature-versions-25-x.html#version-25-15-17)
+        -   [Security Fixes](https://htcondor.org/security/vulnerabilities/):
+            -   [HTCONDOR-2026-0003](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0003)
+            -   [HTCONDOR-2026-0004](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0004)
+            -   [HTCONDOR-2026-0005](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0005)
+            -   [HTCONDOR-2026-0006](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0006)
+            -   [HTCONDOR-2026-0007](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0007)
+            -   [HTCONDOR-2026-0008](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0008)
+        -   Fix bug where lower priority jobs were not scheduled with slots available
+        -   Fix recent bug where the `HOLD_IF_DISK_EXCEEDED` policy never evicted jobs
+        -   Fix `condor_watch_q` bug to show the correct job state after a checkpoint
+        -   Fix `condor_shadow` job history rotation to not lose epoch records
+        -   Fix `condor_userprio` bug to not show bogus resource usage when none exists
+        -   Fix a bug that could cause the schedd to exit when `$$()` expansion fails
+        -   HTCondor now closes files as the job owner to work better with Lustre
+
 **December 15, 2026:** gfal2 2.35.1-1.1
 ----------------------------------------------------------------------------------------------------------------------
 -   gfal2 2.35.1-1.1
@@ -194,7 +226,7 @@ Latest News
         -   WLCG data integrity support for HTTP TPC transfers using Repr-Digest header
         -   Also see the [talk](https://indico.cern.ch/event/1622471/contributions/6945846/) on XRootD 6.0 at the EOS Workshop 2026 (slides & recording)
 
-**September 22, 2026:** HTCondor 25.0.14; Upcoming: HTCondor 25.0.14
+**September 22, 2026:** HTCondor 25.0.14; Upcoming: HTCondor 25.13.3
 ----------------------------------------------------------------------------------------------------------------------
 -   [HTCondor 25.0.14](https://htcondor.readthedocs.io/en/25.0/version-history/lts-versions-25-0.html#version-25-0-14)
     -   Access Point [Security Fix](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0002)
