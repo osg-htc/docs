@@ -28,6 +28,58 @@ Updates to critical packages are also announced by email and are sent to the fol
 Latest News
 -----------
 
+**December 17, 2026:** HTCondor 26.0.3; Upcoming: 26.2.2
+----------------------------------------------------------------------------------------------------------------------
+-   [HTCondor 26.0.3](https://htcondor.readthedocs.io/en/26.0/version-history/lts-versions-26-0.html#version-26-0-3)
+    -   [Security Fixes](https://htcondor.org/security/vulnerabilities/):
+        -   [HTCONDOR-2026-0003](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0003)
+        -   [HTCONDOR-2026-0004](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0004)
+        -   [HTCONDOR-2026-0005](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0005)
+        -   [HTCONDOR-2026-0006](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0006)
+        -   [HTCONDOR-2026-0007](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0007)
+        -   [HTCONDOR-2026-0008](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0008)
+    -   Improved kernel tuning for cgroup v2 systems
+    -   Improved GPU utilization reporting
+    -   Fix bug calculating TransferOutQueued
+    -   Fix bug where late materialization jobs submitted on hold started idle
+    -   Improved handling of Ctrl+C by `condor_watch_q`
+    -   Fix bug where lower priority jobs were not scheduled with slots available
+    -   Fix recent bug where the `HOLD_IF_DISK_EXCEEDED` policy never evicted jobs
+    -   Fix `condor_watch_q` bug to show the correct job state after a checkpoint
+    -   Fix `condor_shadow` job history rotation to not lose epoch records
+    -   Fix `condor_userprio` bug to not show bogus resource usage when none exists
+    -   Fix a bug that could cause the schedd to exit when `$$()` expansion fails
+    -   HTCondor now closes files as the job owner to work better with Lustre
+
+-   Upcoming
+    -   [HTCondor 26.2.2](https://htcondor.readthedocs.io/en/26.x/version-history/feature-versions-26-x.html#version-26-2-2)
+        -   [Security Fixes](https://htcondor.org/security/vulnerabilities/):
+            -   [HTCONDOR-2026-0003](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0003)
+            -   [HTCONDOR-2026-0004](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0004)
+            -   [HTCONDOR-2026-0005](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0005)
+            -   [HTCONDOR-2026-0006](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0006)
+            -   [HTCONDOR-2026-0007](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0007)
+            -   [HTCONDOR-2026-0008](https://htcondor.org/security/vulnerabilities/HTCONDOR-2026-0008)
+        -   Add organized output submit commands to put job results in directories
+        -   Better detection and isolation of GPUs
+        -   Improved handling of mixed mode networking (IPv4 and IPv6)
+        -   The job ad now contains attributes to monitor memory request and usage
+        -   Improved batch grid universe to specify the number of CPUs and machines
+        -   Incremental improvements to HTCondor annexes
+        -   Removed the deprecated legacy DAGMan file parser
+        -   Improved kernel tuning for cgroup v2 systems
+        -   Improved GPU utilization reporting
+        -   Fix bug calculating TransferOutQueued
+        -   Fix bug where late materialization jobs submitted on hold started idle
+        -   Improved handling of Ctrl+C by `condor_watch_q`
+        -   Fix bug where lower priority jobs were not scheduled with slots available
+        -   Fix recent bug where the `HOLD_IF_DISK_EXCEEDED` policy never evicted jobs
+        -   Fix `condor_watch_q` bug to show the correct job state after a checkpoint
+        -   Fix `condor_shadow` job history rotation to not lose epoch records
+        -   Fix `condor_userprio` bug to not show bogus resource usage when none exists
+        -   Fix a bug that could cause the schedd to exit when `$$()` expansion fails
+        -   HTCondor now closes files as the job owner to work better with Lustre
+
 **December 15, 2026:** XRootD 6.2.2-1.2
 ----------------------------------------------------------------------------------------------------------------------
 -   XRootD 6.2.2-1.2
