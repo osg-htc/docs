@@ -74,6 +74,7 @@ nav:
   - Data Origin:
       - 'Install from container': 'data/osdf/install-origin-container.md'
       - 'Install from RPM': 'data/osdf/install-origin-rpm.md'
+  - 'Collection Management': 'data/osdf/collections.md'
 - Releases:
   - 'Release Series': 'release/release_series.md'
   - OSG 26:
